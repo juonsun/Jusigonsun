@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:07:46.059Z",
+  "generatedAt": "2026-12-08T07:27:37.793Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -359,16 +359,6 @@
       "receiptDate": "20260910",
       "receiptNo": "20260910800393",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800393"
-    },
-    {
-      "companyId": "009540",
-      "companyName": "HD한국조선해양",
-      "stockCode": "009540",
-      "reportName": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "filerName": "HD한국조선해양",
-      "receiptDate": "20260908",
-      "receiptNo": "20260908800414",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260908800414"
     }
   ]
 }
