@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:27:37.793Z",
+  "generatedAt": "2026-12-09T06:31:49.212Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,16 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "042660",
+      "companyName": "한화오션",
+      "stockCode": "042660",
+      "reportName": "단일판매ㆍ공급계약체결              ",
+      "filerName": "한화오션",
+      "receiptDate": "20261209",
+      "receiptNo": "20261209800092",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092"
+    },
     {
       "companyId": "010120",
       "companyName": "LS ELECTRIC",
