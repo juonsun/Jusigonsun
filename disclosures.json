@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:31:49.212Z",
+  "generatedAt": "2026-12-10T10:14:40.468Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,16 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "042660",
+      "companyName": "한화오션",
+      "stockCode": "042660",
+      "reportName": "단일판매ㆍ공급계약체결              ",
+      "filerName": "한화오션",
+      "receiptDate": "20261210",
+      "receiptNo": "20261210800145",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800145"
+    },
     {
       "companyId": "042660",
       "companyName": "한화오션",
@@ -349,26 +359,6 @@
       "receiptDate": "20260914",
       "receiptNo": "20260914800537",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914800537"
-    },
-    {
-      "companyId": "207940",
-      "companyName": "삼성바이오로직스",
-      "stockCode": "207940",
-      "reportName": "단일판매ㆍ공급계약체결              ",
-      "filerName": "삼성바이오로직스",
-      "receiptDate": "20260910",
-      "receiptNo": "20260910800388",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800388"
-    },
-    {
-      "companyId": "207940",
-      "companyName": "삼성바이오로직스",
-      "stockCode": "207940",
-      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "filerName": "삼성바이오로직스",
-      "receiptDate": "20260910",
-      "receiptNo": "20260910800393",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260910800393"
     }
   ]
 }
