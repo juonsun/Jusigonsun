@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:29:57.260Z",
+  "generatedAt": "2026-12-14T09:54:23.950Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -349,16 +349,6 @@
       "receiptDate": "20260915",
       "receiptNo": "20260915800149",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260915800149"
-    },
-    {
-      "companyId": "298040",
-      "companyName": "효성중공업",
-      "stockCode": "298040",
-      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "filerName": "효성중공업",
-      "receiptDate": "20260914",
-      "receiptNo": "20260914800537",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914800537"
     }
   ]
 }
