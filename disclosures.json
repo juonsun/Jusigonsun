@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:17:54.406Z",
+  "generatedAt": "2026-12-19T01:04:19.690Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,26 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "009540",
+      "companyName": "HD한국조선해양",
+      "stockCode": "009540",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
+      "filerName": "HD한국조선해양",
+      "receiptDate": "20261218",
+      "receiptNo": "20261218800383",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800383"
+    },
+    {
+      "companyId": "298040",
+      "companyName": "효성중공업",
+      "stockCode": "298040",
+      "reportName": "단일판매ㆍ공급계약체결              ",
+      "filerName": "효성중공업",
+      "receiptDate": "20261218",
+      "receiptNo": "20261218800784",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800784"
+    },
     {
       "companyId": "373220",
       "companyName": "LG에너지솔루션",
