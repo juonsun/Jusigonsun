@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:35:37.178Z",
+  "generatedAt": "2026-12-21T00:59:03.051Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,16 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "010120",
+      "companyName": "LS ELECTRIC",
+      "stockCode": "010120",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "filerName": "엘에스일렉트릭",
+      "receiptDate": "20261221",
+      "receiptNo": "20261221800125",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800125"
+    },
     {
       "companyId": "009540",
       "companyName": "HD한국조선해양",
@@ -369,16 +379,6 @@
       "receiptDate": "20260928",
       "receiptNo": "20260928800496",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928800496"
-    },
-    {
-      "companyId": "042660",
-      "companyName": "한화오션",
-      "stockCode": "042660",
-      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
-      "filerName": "한화오션",
-      "receiptDate": "20260921",
-      "receiptNo": "20260921800302",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260921800302"
     }
   ]
 }
