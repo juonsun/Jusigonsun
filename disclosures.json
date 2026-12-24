@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:00:08.576Z",
+  "generatedAt": "2026-12-24T02:18:38.955Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,16 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "010120",
+      "companyName": "LS ELECTRIC",
+      "stockCode": "010120",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "filerName": "엘에스일렉트릭",
+      "receiptDate": "20261223",
+      "receiptNo": "20261223800475",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800475"
+    },
     {
       "companyId": "207940",
       "companyName": "삼성바이오로직스",
