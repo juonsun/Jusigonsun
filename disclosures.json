@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:17:10.908Z",
+  "generatedAt": "2026-12-28T01:58:26.647Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -399,26 +399,6 @@
       "receiptDate": "20260930",
       "receiptNo": "20260930800924",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260930800924"
-    },
-    {
-      "companyId": "034730",
-      "companyName": "SK",
-      "stockCode": "034730",
-      "reportName": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)              ",
-      "filerName": "SK",
-      "receiptDate": "20260928",
-      "receiptNo": "20260928800431",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928800431"
-    },
-    {
-      "companyId": "042660",
-      "companyName": "한화오션",
-      "stockCode": "042660",
-      "reportName": "단일판매ㆍ공급계약체결              ",
-      "filerName": "한화오션",
-      "receiptDate": "20260928",
-      "receiptNo": "20260928800496",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260928800496"
     }
   ]
 }
