@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:18:50.401Z",
+  "generatedAt": "2027-01-01T02:31:45.677Z",
   "lookbackDays": 90,
   "keywords": [
     "단일판매",
@@ -10,6 +10,36 @@
     "양해각서"
   ],
   "items": [
+    {
+      "companyId": "207940",
+      "companyName": "삼성바이오로직스",
+      "stockCode": "207940",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "filerName": "삼성바이오로직스",
+      "receiptDate": "20261231",
+      "receiptNo": "20261231800668",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800668"
+    },
+    {
+      "companyId": "207940",
+      "companyName": "삼성바이오로직스",
+      "stockCode": "207940",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결(자율공시)              ",
+      "filerName": "삼성바이오로직스",
+      "receiptDate": "20261231",
+      "receiptNo": "20261231800735",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800735"
+    },
+    {
+      "companyId": "207940",
+      "companyName": "삼성바이오로직스",
+      "stockCode": "207940",
+      "reportName": "[기재정정]단일판매ㆍ공급계약체결              ",
+      "filerName": "삼성바이오로직스",
+      "receiptDate": "20261231",
+      "receiptNo": "20261231800749",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800749"
+    },
     {
       "companyId": "267260",
       "companyName": "HD현대일렉트릭",
@@ -379,16 +409,6 @@
       "receiptDate": "20261006",
       "receiptNo": "20261006800410",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261006800410"
-    },
-    {
-      "companyId": "207940",
-      "companyName": "삼성바이오로직스",
-      "stockCode": "207940",
-      "reportName": "단일판매ㆍ공급계약체결(자율공시)              ",
-      "filerName": "삼성바이오로직스",
-      "receiptDate": "20261002",
-      "receiptNo": "20261002800830",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261002800830"
     }
   ]
 }
